@@ -6,7 +6,7 @@
     xmlns:l="sap.ui.layout"
     xmlns:f="sap.ui.layout.form">
 
-    <Page id="page" title="{i18n>title}">
+    <Page id="page1" title="{i18n>title}">
         <content>
 
             <!-- Vertical Layout -->
