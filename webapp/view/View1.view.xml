@@ -1,0 +1,106 @@
+<mvc:View
+    controllerName="anteric.info.layouts.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    xmlns:f="sap.ui.layout.form">
+
+    <Page id="page" title="{i18n>title}">
+        <content>
+
+            <!-- Vertical Layout -->
+            <Panel headerText="Vertical Layout" expandable="true" class="sapUiSmallMargin">
+                <VBox class="sapUiSmallMargin">
+                    <Label text="Name"/>
+                    <Input width="100%"/>
+                    <Button text="Submit" class="sapUiSmallMarginTop"/>
+                </VBox>
+            </Panel>
+
+            <!-- Horizontal Layout -->
+            <Panel headerText="Horizontal Layout" expandable="true" class="sapUiSmallMargin">
+                <HBox class="sapUiSmallMargin" alignItems="Center" justifyContent="Start">
+                    <Label text="Name" class="sapUiSmallMarginEnd"/>
+                    <Input width="200px" class="sapUiSmallMarginEnd"/>
+                    <Button text="Submit"/>
+                </HBox>
+            </Panel>
+
+            <!-- Grid Layout -->
+            <Panel headerText="Grid Layout" expandable="true" class="sapUiSmallMargin">
+                <content>
+                    <Title text="Employee Details" class="sapUiSmallMarginBottom"/>
+
+                    <l:Grid defaultSpan="L6 M6 S12" hSpacing="2" vSpacing="2">
+
+                        <VBox>
+                            <Label text="First Name"/>
+                            <Input width="100%"/>
+                        </VBox>
+
+                        <VBox>
+                            <Label text="Last Name"/>
+                            <Input width="100%"/>
+                        </VBox>
+
+                        <VBox>
+                            <Label text="Email"/>
+                            <Input width="100%"/>
+                        </VBox>
+
+                        <VBox>
+                            <Label text="Mobile"/>
+                            <Input width="100%"/>
+                        </VBox>
+
+                    </l:Grid>
+                </content>
+            </Panel>
+
+            <!-- Simple Form -->
+            <Panel headerText="Simple Form" expandable="true" class="sapUiSmallMargin">
+                <content>
+
+                    <f:SimpleForm
+                        id="idSimpleForm"
+                        editable="true"
+                        layout="ResponsiveGridLayout"
+                        title="Employee Details"
+                        labelSpanL="3"
+                        labelSpanM="3"
+                        labelSpanS="12"
+                        emptySpanL="4"
+                        emptySpanM="4"
+                        emptySpanS="0"
+                        columnsL="2"
+                        columnsM="1"
+                        class="sapUiSmallMargin">
+
+                        <Label text="Employee ID"/>
+                        <Input placeholder="Enter Employee ID"/>
+
+                        <Label text="Name"/>
+                        <Input placeholder="Enter Name"/>
+
+                        <Label text="Email"/>
+                        <Input placeholder="Enter Email"/>
+
+                        <Label text="Department"/>
+                        <Select>
+                            <items>
+                                <core:Item key="IT" text="IT"/>
+                                <core:Item key="HR" text="HR"/>
+                                <core:Item key="FIN" text="Finance"/>
+                            </items>
+                        </Select>
+
+                    </f:SimpleForm>
+
+                </content>
+            </Panel>
+
+        </content>
+    </Page>
+
+</mvc:View>
